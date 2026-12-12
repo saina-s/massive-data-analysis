@@ -1,6 +1,6 @@
 # Massive Data Analysis
 
-A collection of coursework, practical implementations, and experiments completed as part of the **Massive Data Analysis** course.
+A collection of coursework, practical implementations, and experiments completed as part of the **Massive Data Analysis** course, taught by **Dr.Gholampour**.
 
 This repository explores techniques and technologies for processing large-scale datasets, including memory-efficient algorithms, MapReduce, Hadoop, and Apache Spark.
 
