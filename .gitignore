@@ -1,0 +1,18 @@
+# Large datasets and generated outputs
+exercise1/numbers.txt
+exercise1/output.txt
+exercise2/access.log
+
+# Runtime logs
+*.log
+!exercise3/sample_access.log
+
+# Python environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Generated Spark files
+spark-warehouse/
+metastore_db/
